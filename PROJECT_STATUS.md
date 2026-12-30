@@ -1,26 +1,32 @@
 # Project status
 
 **Last updated:** 2026-12-30  
-**Phase:** Pre-launch preparation  
+**Phase:** Pilot content preparation / first publishing cycle  
 **Experiment window:** January–March 2027
 
 ## Objective
-Run a small, low-cost test of CuriousByte as a faceless Hinglish technology/AI media brand. Learn whether a sustainable content format attracts a relevant audience and shows credible commercial intent.
+Run a low-cost test of CuriousByte as a faceless, India-first Hinglish media brand explaining technology, cybersecurity and smarter digital life. Learn whether a sustainable format attracts a relevant audience and shows credible commercial intent.
 
 ## Current decisions
+- Brand promise: Understand technology. Stay secure. Work smarter.
+- Editorial scope: AI & automation; cybersecurity & privacy; everyday technology; emerging technology & trends; smarter digital life.
 - Primary channel: YouTube Shorts. Secondary test: X, using original posts.
 - Language: conversational Hinglish voiceover; English captions.
-- Starting cadence: aim for 1–2 Shorts/week only if the 1–2 hour weekend budget allows it.
+- Cadence: one Short/week as the base plan; a second is optional only if the 1–2 hour weekend budget allows it.
 - Spend: January target ₹0–₹500. No paid tools until a real bottleneck is demonstrated.
 - Production: manual, AI-assisted workflow; do not build software for this project unless it clearly saves time.
 
-## Next actions
-1. Check employer policies and clear brand/domain/social handle availability before public launch.
-2. Produce two small pilot videos: UPI QR payment flow and an AI spreadsheet demo using fictional data.
-3. Publish when quality-checked; record baseline metrics and actual production time.
+## Immediate next actions
+1. Confirm whether the UPI Short has actually been published; add its live YouTube URL if so.
+2. If not yet published, complete final QA and publish when ready.
+3. Prepare the QR payment vs QR-code scam Short using official, current sources and fictional examples.
+4. Maintain a source note for every trend or cybersecurity claim.
+5. Check employer policies and clear brand/domain/social handle availability before public launch.
 
 ## Risks / open questions
 - Brand name, handles, domain and trademark availability are unverified.
+- User reported the UPI video asset is ready/uploaded to GitHub; the MP4 binary has not been independently verified through the available file-reading interface.
+- YouTube publication has not been confirmed in project records.
 - Validate factual claims and current platform policies before publishing or relying on monetization.
 - No audience, revenue or conversion baseline exists yet.
 
