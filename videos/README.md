@@ -4,7 +4,7 @@ Store each Short in its own numbered folder. Use descriptive slugs once the topi
 
 ```
 videos/
-├── 001-topic-slug/
+├── 001-upi/
 │   ├── final.mp4
 │   ├── script.md
 │   └── metadata.md
