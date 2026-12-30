@@ -31,3 +31,28 @@ YouTube Shorts is the primary learning channel. X is a secondary place to test c
 
 ## Stop / pivot signals
 Reassess after the 90-day test if production is unsustainable, content gets no meaningful audience signal, or no repeatable topic/format emerges. Do not interpret one viral or weak post as proof.
+
+## Primary business objective: secondary income
+
+The objective is to build a sustainable, legitimate secondary-income stream alongside full-time employment. Content is a possible customer-acquisition and trust-building channel, not the end goal. The brand, platforms, topic mix and business model are all changeable.
+
+### Non-negotiable principles
+- Optimise for net income per hour, not views, followers or vanity metrics.
+- Protect the user's full-time employment, employer IP and confidential information.
+- Keep experiments low-cost; do not buy tools, courses or ads without a clear test and payback hypothesis.
+- Validate demand before building a product or service.
+- Do not assume content monetisation is the only or fastest path to income.
+- Be willing to pivot the topic, audience, format, platform, offer or business model based on evidence.
+
+### Opportunity portfolio
+Review multiple paths rather than locking into one:
+1. Content-led audience and relevant affiliate partnerships.
+2. Small digital products, templates, checklists or guides solving a validated problem.
+3. Productised, tightly scoped automation or technology services, subject to employer policy and available capacity.
+4. Consulting, workshops or training only where expertise, demand and conflict checks support it.
+5. Other low-capital online business opportunities discovered through monthly research.
+
+Score each opportunity on customer pain, willingness to pay, access to buyers, time to first revenue, delivery effort, repeatability, upfront cost, risk and employment compatibility.
+
+### Monthly operating cycle
+At month-end, review audience and commercial signals, revenue and costs, time spent, production burden and market changes. Choose one of: continue, double down, modify, pause, pivot or stop. Record the evidence and the next month's single most important experiment. No channel or pillar receives permanent priority by default.
