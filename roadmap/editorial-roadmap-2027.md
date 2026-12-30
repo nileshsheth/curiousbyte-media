@@ -127,3 +127,20 @@ Review at the end of each month. Prioritise repeatable audience value and produc
 - **End January:** Is the workflow sustainable? Which pillar earns useful engagement?
 - **End February:** Which formats deserve another test? Are viewers asking follow-up questions?
 - **End March:** Continue, narrow, pivot or stop based on audience signals, quality and time cost—not wishful revenue forecasts.
+
+
+## 10. Business flexibility and monthly correction
+
+The roadmap is a working hypothesis, not a fixed commitment. The objective is sustainable secondary income; content is one route to reach buyers and build trust, not an end in itself.
+
+At the end of every month, review:
+- Which audience problems appeared repeatedly?
+- Which topics or formats generated meaningful questions, leads or buying intent?
+- Did any experiment generate actual revenue? What was the net amount after direct costs?
+- How many hours did research, production, promotion, sales and delivery consume?
+- What was the net income per hour, or the clearest leading indicator if revenue has not started?
+- Are there alternative products, services or business models with better demand and time economics?
+
+Choose one decision for each active experiment: **continue, double down, modify, pause, pivot or stop**. Record the evidence, decision, owner and next test. Do not preserve a content pillar or platform merely because it appears in this roadmap. Do not chase every trend; choose topics that create viewer value and can plausibly connect to a customer problem or business opportunity.
+
+Keep a small opportunity backlog beyond content: digital products, useful templates, affiliate partnerships, productised technology/automation services, training and other low-capital opportunities. Validate willingness to pay before investing significant time or money. Evaluate employer-policy compatibility before any service or consulting activity.
