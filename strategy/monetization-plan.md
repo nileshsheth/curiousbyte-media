@@ -1,42 +1,42 @@
-# Monetization plan
+# Monetization and secondary-income plan
 
-Revenue is unvalidated. The first goal is evidence of audience relevance, not immediate monetization.
+## Objective
 
-| Stage | Test | Gate |
+Build a sustainable secondary-income stream. Audience growth is useful only when it helps establish trust, reach buyers or validate a valuable problem. Revenue is not yet validated.
+
+## Opportunity tracks
+
+| Track | Example test | Evidence required before investing more |
 |---|---|---|
-| 1 | Build a useful content library | Consistent sustainable publishing |
-| 2 | Relevant affiliate links | Viewers ask about tools; disclose clearly |
-| 3 | Small templates/checklists | Repeated demand for the same resource |
-| 4 | Narrow automation service | Qualified inbound interest and capacity |
-| 5 | Sponsorships | Credible audience fit and repeatable reach |
+| Audience-led | Relevant affiliate recommendation or sponsor fit | Viewer questions, clicks, qualified intent and transparent disclosure |
+| Digital products | Template, checklist, guide or small toolkit | Repeated requests and willingness to pay |
+| Productised services | Narrow automation or technology service | Qualified buyer conversations, clear scope and delivery capacity |
+| Expertise-led | Workshop, training or consulting | Buyer demand, feasible delivery and employment-policy clearance |
+| Alternative venture | Other low-capital online opportunity | Clear customer problem, reachable buyers and bounded test |
 
-Track revenue, fees, refunds, taxes, hours spent and net return. Never imply an endorsement that is not genuine. Check current platform and affiliate terms before launch. Avoid buying subscriptions based on speculative future income.
+These are options, not a prescribed sequence. Choose based on evidence and economics.
 
-## Business-first approach
+## Monthly scorecard
 
-The goal is secondary income, not simply audience growth. Content is one possible route to trust and distribution; it is not mandatory if another validated opportunity offers better economics and fits the user's constraints.
-
-### Opportunity tracks to evaluate
-- **Audience-led:** relevant affiliate partnerships, sponsorships and platform monetisation when eligible.
-- **Digital products:** practical templates, checklists, guides or small resources after repeated demand is visible.
-- **Services:** narrow automation or technology services with clear scope, delivery time and pricing; only after employment-policy and conflict checks.
-- **Expertise-led:** workshops, training or consulting where buyer demand and capacity are demonstrated.
-- **Alternative ventures:** evaluate other low-capital opportunities when market evidence suggests a better return on time.
-
-### Monthly scorecard
-Track for each experiment:
+For every experiment, record:
 - Customer problem and target buyer.
-- Evidence of willingness to pay (not just likes or views).
-- Leads, conversations, conversion and actual collected revenue.
-- Direct costs, fees, refunds and tax obligations.
-- Hours spent on research, marketing, sales and delivery.
+- Evidence of willingness to pay—not just views, likes or compliments.
+- Leads, conversations, conversion and collected revenue.
+- Direct costs, fees, refunds and applicable tax obligations.
+- Hours spent on research, production, promotion, sales and delivery.
 - Net contribution and net income per hour.
 - Repeatability, customer satisfaction, operational risk and employment compatibility.
 
-### Decision rules
+## Decision rules
+
 - Do not build before validating demand.
-- Do not spend on subscriptions, ads or inventory without a bounded test and a stop condition.
-- Do not confuse gross sales with profit or views with purchase intent.
-- Keep affiliate and sponsorship disclosures clear and genuine.
-- Reassess every month; change or stop an idea when evidence is weak or the time economics are poor.
-- Any income target is an aspiration until supported by actual sales and repeatable unit economics.
+- Do not buy subscriptions, ads or inventory without a bounded test and stop condition.
+- Distinguish gross sales from profit and views from purchase intent.
+- Disclose affiliate relationships and sponsorships clearly; recommend only things that are genuinely relevant.
+- Verify platform and partner terms before relying on monetisation.
+- Reassess monthly; change or stop an idea when evidence is weak or time economics are poor.
+- Never treat an aspirational income target as a forecast.
+
+## Employment and delivery safeguards
+
+Before offering services, consulting or training, check employer moonlighting, IP, confidentiality and conflict policies. Use separate personal devices, accounts, storage and code. Never use employer/client confidential information, systems, assets or time.
