@@ -32,3 +32,19 @@ Run a low-cost test of CuriousByte as a faceless, India-first Hinglish media bra
 
 ## Weekly update
 Add published links, metrics, hours spent, spend, what worked, what failed and the next experiment. Keep the plan realistic when work is busy.
+
+
+## Business objective and operating philosophy
+- Primary goal: build a sustainable secondary-income stream alongside full-time employment.
+- Content is an acquisition/trust channel experiment, not the business objective itself.
+- No fixed niche, platform, format or monetisation method. Reassess monthly and pivot when evidence supports it.
+- Optimise for real customer demand, net income per hour, low upfront cost and repeatability—not vanity metrics.
+- Maintain an opportunity backlog covering audience-led income, digital products, productised services and other low-capital options.
+- Every month choose what to continue, double down on, modify, pause, pivot or stop, and record why.
+
+## Monthly review checklist
+1. Review audience feedback, leads, sales and actual collected revenue.
+2. Calculate direct costs, total hours and net income per hour.
+3. Identify the strongest customer problem and evidence of willingness to pay.
+4. Compare content and non-content opportunities against time, risk and employment compatibility.
+5. Set one primary experiment for the next month and a clear stop condition.
